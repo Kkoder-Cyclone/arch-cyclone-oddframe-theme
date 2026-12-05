@@ -90,6 +90,6 @@ omarchy theme install https://github.com/Kkoder-Cyclone/omarchy-oddframe-theme
 
 <div align="center">
 
-**CYCLONE ODDFRAME** · [cyclonev2.com/studio](https://cyclonev2.com/studio/) · MIT License
+**CYCLONE ODDFRAME** · [cyclonev2.com/studio](https://cyclonev2.com/studio/) · theme by **Kkoder** · MIT License
 
 </div>
