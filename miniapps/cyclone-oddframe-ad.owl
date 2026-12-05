@@ -1,0 +1,69 @@
+// CYCLONE ODDFRAME — постер-миниапп для OmaChat: картинка целиком, тап — переход на студию.
+// Бумага нарисована кодом (без ассетов) — файл остаётся маленьким для ссылки-шаринга.
+app "cyclone oddframe" {
+  meta { owl: 10; description: "CYCLONE ODDFRAME — бумажный дизайн для omalauncher. Плитки, темы, виджеты и мини-аппы под заказ."; version: "0.2.0"; license: "MIT" }
+  title: "CYCLONE ODDFRAME"
+  edge: true
+  icon: """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+    <rect width="256" height="256" rx="56" fill="#181615"/>
+    <path d="M60 50 h136 v122 l-15 11 -15 -8 -13 12 -14 -9 -17 8 -13 -10 -15 9 -13 -8 -17 8 -14 -9 z" fill="#F45113"/>
+    <path d="M60 50 h136 v8 h-136 z" fill="#f7efe1" fill-opacity="0.85"/>
+    <path d="M80 84 h96 M80 108 h96 M80 132 h64" stroke="#181615" stroke-width="11" stroke-linecap="round"/>
+  </svg>"""
+  // Весь экран — одна картинка; тап в любом месте ведёт на студию.
+  Box {
+    fill: true
+    onTap: url("https://cyclonev2.com/studio/")
+    Canvas { width: screenWidth ?? 400; height: screenHeight ?? 800
+      rect(0, 0, width, height, fill: #181615)
+      for i in range(40) {
+        rect(0, 40 + i * (height / 40), width, 0.6, fill: alpha(#F45113, 0.015 + (i % 3) * 0.008))
+      }
+      // рваная оранжевая бумага-постер по центру
+      let w = width - 52
+      let x0 = 26
+      let y0 = (height - 300) / 2
+      let jag = range(12).map(i => [x0 + w - (i + 0.5) * (w / 12), y0 + 250 + (i % 2) * 10])
+      path([[x0, y0], [x0 + w, y0], [x0 + w, y0 + 250]] + jag + [[x0, y0 + 250]], closed: true, fill: #F45113)
+      rect(x0, y0, w, 7, fill: alpha(#f7efe1, 0.85))
+      rect(x0, y0, 5, 250, fill: alpha(#f7efe1, 0.3))
+      rect(x0 + w - 5, y0, 5, 250, fill: alpha(#181615, 0.35))
+    }
+    Column {
+      fill: true
+      padding: [14, 16]
+      Spacer { weight: 1.1 }
+      Box {
+        height: 300
+        fill: width
+        padding: [0, 26]
+        Column {
+          fill: true
+          padding: [26, 20]
+          gap: 8
+          Text { text: "CYCLONE"; font: mono; fontSize: 30; bold: true; color: #181615; letterSpacing: 4 }
+          Text { text: "ODDFRAME"; font: mono; fontSize: 30; bold: true; color: #181615; letterSpacing: 2 }
+          Box { width: 74; height: 3; background: #181615 }
+          Text { text: "придаём идеям форму"; font: mono; fontSize: 14; bold: true; color: #181615 }
+          Text { text: "бумажный дизайн для omalauncher: от экрана до пространства"; font: mono; fontSize: 11; color: alpha(#181615, 0.8) }
+        }
+      }
+      Spacer { weight: 1 }
+      Column {
+        gap: 10
+        align: center
+        Text { text: "плитки · темы · виджеты · мини-аппы"; font: mono; fontSize: 12; color: #F45113; letterSpacing: 1 }
+        Canvas {
+          height: 8
+          width: 220
+          let wave = range(26).map(i => [1 + (i / 25) * 200, 4 + sin((i / 25) * 17) * 1.2 + sin(i * 2.3) * 0.3])
+          let curl = range(20).map(i => [180 + cos(-3.14 + (i / 19) * 4.4) * (4.5 - (i / 19) * 3.8), 4 + sin(-3.14 + (i / 19) * 4.4) * (4.5 - (i / 19) * 3.8) * 0.85])
+          path(wave, stroke: alpha(#F45113, 0.7), width: 1.2, cap: round)
+          path(curl, stroke: alpha(#F45113, 0.7), width: 1.2, cap: round)
+        }
+        Text { text: "тап — студия откроется"; font: mono; fontSize: 9; color: alpha(#f7efe1, 0.4) }
+      }
+      Spacer { height: screenInset }
+    }
+  }
+}

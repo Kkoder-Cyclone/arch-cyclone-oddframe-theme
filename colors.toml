@@ -1,0 +1,51 @@
+# Cyclone ODDFrame — paper theme for Omarchy
+# black paper, torn edges, orange ink. Part of the CYCLONE ODDFRAME design system.
+mode = "dark"
+
+accent = "#F45113"
+selection = "#2a2724"
+muted = "#8a7d6d"
+
+background = "#181615"
+dark_background = "#121110"
+darker_background = "#0d0c0b"
+lighter_background = "#262320"
+
+foreground = "#f3e9d7"
+dark_foreground = "#8a7d6d"
+light_foreground = "#e4d5bc"
+bright_foreground = "#f7efe1"
+
+red = "#e0401c"
+yellow = "#d99a0f"
+orange = "#F45113"
+green = "#6b8f4a"
+cyan = "#4a7d7d"
+blue = "#5a7aa8"
+magenta = "#c04a8a"
+brown = "#5e4a38"
+
+bright_red = "#F45113"
+bright_yellow = "#f0b429"
+bright_green = "#8ab55e"
+bright_cyan = "#5ea3a3"
+bright_blue = "#7a9ecf"
+bright_magenta = "#e05aa8"
+
+# terminal palette
+color0 = "#262320"
+color1 = "#e0401c"
+color2 = "#6b8f4a"
+color3 = "#d99a0f"
+color4 = "#5a7aa8"
+color5 = "#c04a8a"
+color6 = "#4a7d7d"
+color7 = "#e4d5bc"
+color8 = "#8a7d6d"
+color9 = "#F45113"
+color10 = "#8ab55e"
+color11 = "#f0b429"
+color12 = "#7a9ecf"
+color13 = "#e05aa8"
+color14 = "#5ea3a3"
+color15 = "#f7efe1"

@@ -1,0 +1,37 @@
+{
+  "name": "Cyclone ODDFrame DS",
+  "version": "v1",
+  "date": "2026-12-04",
+  "source": "cyclone-oddframe-studio / brandbook-final v1.0 (логотипы A/B/C приняты владельцем)",
+  "theme": "Бумага / форма / работающий продукт. Бумажная айдентика студии.",
+  "surfaces": {
+    "paper": "#f3e9d7",
+    "paper-deep": "#e4d5bc",
+    "card": "#e4d5bc",
+    "ink": "#181615",
+    "sand": "#bda789"
+  },
+  "accents": {
+    "accent": "#F45113",
+    "note": "оранжевый огонь — акцент и активное; никаких новых цветов"
+  },
+  "text": {
+    "primary": "#181615",
+    "secondary": "#6b5d4d",
+    "muted": "#bda789"
+  },
+  "fonts": {
+    "display": "Days One",
+    "text": "Rubik (400/650/700)",
+    "files": "репо cyclone-oddframe-studio / brandbook-final/fonts + ~/.fonts на телефоне"
+  },
+  "radius": { "card": 10, "chip": 8, "ink-bar": 10 },
+  "logo": {
+    "approved": ["A", "B", "C"],
+    "files": "brand-system/screens/logo-contrast-a/b/c.png; SVG: brandbook-final/assets/logo-paper.svg"
+  },
+  "links": {
+    "repo": "Kkoder-Cyclone/cyclone-oddframe-studio",
+    "site": "Rust-сайт студии — основной сайт на cyclonev2.com, вход на Cyclone Proxy"
+  }
+}

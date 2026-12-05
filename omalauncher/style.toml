@@ -1,0 +1,37 @@
+# The launcher's style. The Style menu writes it too; settings left out have
+# their default, and defaults.toml next to this file lists them all.
+# Changes show on the phone within a second; errors.txt says what was ignored.
+
+version = 1
+theme = "oddframe"
+background = "4-paper-final.webp"
+font = "JetBrains Mono"
+
+[widgets]
+opacity = 0.9
+frost = true
+border-width = 0
+
+[screens]
+border-width = 0
+
+[keybar]
+border-width = 0
+
+[corners]
+scale = 0.5
+
+[status-bar]
+framed = true
+background = "#181615"
+opacity = 1
+border-width = 0
+
+[navigation-bar]
+framed = true
+
+[terminal]
+built-in = true
+
+[gestures]
+swipe-down = "controls.owl"
