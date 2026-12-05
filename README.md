@@ -4,7 +4,7 @@
 
 **black paper · torn edges · orange ink**
 
-[Русский 🇷🇺](#русский) · [English 🇬🇧](#english) · [中文 🇨🇳](#中文)
+[Русский 🇷🇺](#русский-) · [English 🇬🇧](#english-) · [中文 🇨🇳](#中文-)
 
 <img src="preview.png" alt="Cyclone ODDFrame" width="900"/>
 

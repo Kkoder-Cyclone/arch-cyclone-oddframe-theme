@@ -23,15 +23,15 @@
   "fonts": {
     "display": "Days One",
     "text": "Rubik (400/650/700)",
-    "files": "репо cyclone-oddframe-studio / brandbook-final/fonts + ~/.fonts на телефоне"
+    "files": "репо cyclone-oddframe-studio / fonts/ студии"
   },
   "radius": { "card": 10, "chip": 8, "ink-bar": 10 },
   "logo": {
     "approved": ["A", "B", "C"],
-    "files": "brand-system/screens/logo-contrast-a/b/c.png; SVG: brandbook-final/assets/logo-paper.svg"
+    "files": "экраны лого-контраста в студии; SVG: brandbook-final/assets/logo-paper.svg"
   },
   "links": {
-    "repo": "Kkoder-Cyclone/cyclone-oddframe-studio",
-    "site": "Rust-сайт студии — основной сайт на cyclonev2.com, вход на Cyclone Proxy"
+    "repo": "репо студии (приватное)",
+    "site": "сайт студии: cyclonev2.com/studio"
   }
 }

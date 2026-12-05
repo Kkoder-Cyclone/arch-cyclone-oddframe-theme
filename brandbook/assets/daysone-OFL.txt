@@ -1,9 +1,9 @@
-Copyright (c) 2011, Jovanny Lemonad (http://www.jovanny.ru)
+Copyright (c) 2011, Jovanny Lemonad (https://www.jovanny.ru)
 with Reserved Font Name "Days One"
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
