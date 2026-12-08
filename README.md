@@ -20,7 +20,7 @@
 
 ### Установка
 ```
-omarchy theme install https://github.com/Kkoder-Cyclone/omarchy-oddframe-theme
+omarchy theme install https://github.com/Kkoder-Cyclone/arch-cyclone-oddframe-theme
 ```
 или через меню: **Install → Style → Theme**.
 
@@ -37,7 +37,7 @@ omarchy theme install https://github.com/Kkoder-Cyclone/omarchy-oddframe-theme
 ### Вся бумага нарисована кодом
 Ни одной стоковой текстуры: зерно, рваные кромки и «каёмочка» сгенерированы
 скриптом (PIL + numpy) и 9-slice масштабируются на любой размер без потери
-рамки. Философия и ассеты — [cyclone-oddframe-studio](https://cyclonev2.com/studio/).
+рамки. Философия — дизайн-система студии CYCLONE ODDFRAME.
 
 ---
 
@@ -49,7 +49,7 @@ ODDFRAME studio design system ("giving ideas shape").
 
 ### Install
 ```
-omarchy theme install https://github.com/Kkoder-Cyclone/omarchy-oddframe-theme
+omarchy theme install https://github.com/Kkoder-Cyclone/arch-cyclone-oddframe-theme
 ```
 or via the menu: **Install → Style → Theme**.
 
@@ -73,7 +73,7 @@ See the studio at [cyclonev2.com/studio](https://cyclonev2.com/studio/).
 
 ### 安装
 ```
-omarchy theme install https://github.com/Kkoder-Cyclone/omarchy-oddframe-theme
+omarchy theme install https://github.com/Kkoder-Cyclone/arch-cyclone-oddframe-theme
 ```
 或在菜单中：**Install → Style → Theme**。
 
